@@ -105,5 +105,10 @@ using MailKit.Net.Smtp;
 ```
 
 
-[Alt](./e-mail_sender.cs)
+#  Use this example code 
+
+[e-mail_sender.cs](./e-mail_sender.cs)
+
+### Fill the Fields with your e-mail settings
+
 
