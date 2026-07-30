@@ -52,6 +52,58 @@ Visual Studio automatically generates a foundational project structure.
 * **Without Debugging**: Press **Ctrl + F5** to run the app and keep the terminal window open to review final outputs.
 
 
-#  After these initial steps
+#  After these initial steps...
+
+# Install MailKit Using NuGet in Visual Studio
+
+You can install the **MailKit** package into your .NET application using three different methods in Visual Studio. Choose the option that best fits your workflow.
+
+---
+
+### Option 1: Using the NuGet Package Manager (UI)
+1. Open your project in **Visual Studio**.
+2. Right-click your project name in the **Solution Explorer** panel on the right.
+3. Select **Manage NuGet Packages...** from the context menu.
+4. Click on the **Browse** tab at the top-left of the Package Manager window.
+5. In the search bar, type `MailKit`.
+6. Select **MailKit** (by Jeffrey Stedfast) from the search results.
+7. Click the **Install** button on the right-side properties panel.
+8. Click **Apply** or **OK** on any confirmation dialogs to complete the installation.
+
+---
+
+### Option 2: Using the Package Manager Console (CLI)
+1. Go to the top menu and select **Tools** > **NuGet Package Manager** > **Package Manager Console**.
+2. Ensure the **Default project** dropdown menu at the top of the console matches your target project.
+3. Type the following command and press **Enter**:
+   ```powershell
+   Install-Package MailKit
+   ```
+
+---
+
+### Option 3: Using the .NET CLI
+1. Open your terminal of choice (Command Prompt, PowerShell, or Visual Studio Terminal).
+2. Navigate to the directory containing your project's `.csproj` file:
+   ```bash
+   cd path/to/your/project
+   ```
+3. Run the following command:
+   ```bash
+   dotnet add package MailKit
+   ```
+
+---
+
+### Verify the Installation
+To confirm MailKit was installed successfully, open your project's code file (e.g., `Program.cs`) and verify you can import the namespaces without errors:
+
+```csharp
+using MimeKit;
+using MailKit.Net.Smtp;
+
+// Your email code goes here
+```
+
 
 
