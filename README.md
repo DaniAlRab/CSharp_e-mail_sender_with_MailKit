@@ -122,14 +122,14 @@ smtp.gmail.com = Your SMTP Server
 "your_app_password" = Your app Password or token
 
 
-# e-mail set successfully  example:
+# e-mail sent example successfully:
 
-![Alt](./images/img.png)
-
-
+![Alt](./e-mail_sent_sucessfully.png)
 
 
+# e-mail received example successfully:
 
+![Alt](./e-mail_received_sucessfully.png)
 
 
 
