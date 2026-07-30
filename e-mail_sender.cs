@@ -10,9 +10,15 @@ class Program
     {
         // 1. Create the email message
         var message = new MimeMessage();
+        //change transmitter@yahoo.com.br to your e-mail
         message.From.Add(new MailboxAddress("Sender Name", "transmitter@yahoo.com.br"));
+
+        //change receiver@gmail.com"
         message.To.Add(new MailboxAddress("Recipient Name", "receiver@gmail.com"));
+        
+        //choose your subject message
         message.Subject = "Hello from C# and MailKit!";
+        
        // message.Cc = "CarbonCopy@gmail.com";
        // message.Bcc = "BlankCarbonCopy@gmail.com";
 
@@ -25,6 +31,7 @@ class Program
             TextBody = "Testing: This is a modern SMTP email."
         };
         message.Body = bodyBuilder.ToMessageBody();
+        
 
         // 3. Connect and send using SmtpClient
         using (var client = new SmtpClient())
