@@ -1,5 +1,6 @@
-# CSharp_e-mail_sender_With_MailKit
-Add an e-mail message to a C# Application.
+# C# e-mail Sender with MailKit
+
+Add an e-mail sender to your C# Application.
 
 
 #  Creating a Console Application in Visual Studio
@@ -101,9 +102,9 @@ To confirm MailKit was installed successfully, open your project's code file (e.
 ```csharp
 using MimeKit;
 using MailKit.Net.Smtp;
-
-// Your email code goes here
 ```
 
+
+![Use This example code](./Create e-mail_sender.cs)
 
 
