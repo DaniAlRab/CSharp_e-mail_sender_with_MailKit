@@ -109,6 +109,30 @@ using MailKit.Net.Smtp;
 
 [e-mail_sender.cs](./e-mail_sender.cs)
 
-### Fill the Fields with your e-mail settings
+### Modify the Fields to your e-mail settings
+
+transmitter@yahoo.com.br = Your e-mail sender
+
+receiver@gmail.com = Your e-mail receiver
+
+"Hello from C# and MailKit!" = Subject Message
+
+smtp.gmail.com = Your SMTP Server 
+
+"your_app_password" = Your app Password or token
+
+
+# e-mail set successfully  example:
+
+![Alt](./images/img.png)
+
+
+
+
+
+
+
+
+
 
 
