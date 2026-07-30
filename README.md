@@ -111,9 +111,15 @@ using MailKit.Net.Smtp;
 
 ### Modify the Fields to your e-mail settings
 
-transmitter@yahoo.com.br = Your e-mail sender
 
-receiver@gmail.com = Your e-mail receiver
+   ```C#
+message.From.Add(new MailboxAddress("Sender Name", "transmitter@yahoo.com.br")); = Your e-mail sender line
+
+   ```
+
+   ```C#
+message.To.Add(new MailboxAddress("Recipient Name", "receiver@gmail.com")); Your e-mail receiver line
+   ```
 
 "Hello from C# and MailKit!" = Subject Message
 
