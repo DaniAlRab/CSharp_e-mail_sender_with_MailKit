@@ -107,5 +107,5 @@ using MailKit.Net.Smtp;
 
 ![Use This example code](./Create e-mail_sender.cs)
 
-![Alt](./Create e-mail_sender.cs)
+![Alt](./e-mail_sender.cs)
 
